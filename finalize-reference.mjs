@@ -1,0 +1,14 @@
+import {readFile,writeFile} from 'node:fs/promises';
+let html=await readFile('reference.html','utf8');
+html=html.replace(/(<button class="cta(?: cta--gold)?" type="submit")>/g,'$1 disabled>');
+html=html.replace(/<div class="thanks" id="thanks"[\s\S]*?<\/div>/,'');
+if(!html.includes('noscript-contact'))html=html.replace('<form id="consult-form"','<noscript><p class="noscript-contact">To discuss a consultation, call <a href="tel:+971505074686">+971 50 507 4686</a> or email <a href="mailto:info@savoirproperties.com">info@savoirproperties.com</a>.</p></noscript><form id="consult-form"');
+await writeFile('reference.html',html);
+let js=await readFile('dist/reference.js','utf8');
+if(!js.includes('enable local forms'))js=js.replace('  $("#year").textContent',`  // enable local forms only after their handlers can be initialized\n  $$('form button[type="submit"]').forEach(button=>button.disabled=false);\n  $("#year").textContent`);
+js=js.replace('if (!nav.classList.contains("menu-open")) nav.classList.toggle("hide", s > lastY + 2 && s > H * .6 && !nav.contains(document.activeElement));',`if (!nav.classList.contains("menu-open")) { if(s<80||s<lastY-2||nav.contains(document.activeElement))nav.classList.remove('hide');else if(s>lastY+2&&s>H*.6)nav.classList.add('hide'); }`);
+js=js.replace('if (e.key === "Escape") { closeMenu(); burger.focus(); }','if (e.key === "Escape" && menu.classList.contains("open")) { closeMenu(); burger.focus(); }');
+js=js.replace('if (reduce) { pre.classList.add("done");','if (reduce) { document.documentElement.classList.add("site-ready"); pre.classList.add("done");');
+await writeFile('dist/reference.js',js);
+let css=await readFile('dist/reference.css','utf8');if(!css.includes('final reference accessibility'))css+=`\n/* final reference accessibility */\n@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto!important}}\n.noscript-contact{font-size:16px;color:var(--bone-dim)}.noscript-contact a{text-decoration:underline}\n`;
+await writeFile('dist/reference.css',css);

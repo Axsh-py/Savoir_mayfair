@@ -1,0 +1,10 @@
+import {readFile,writeFile} from 'node:fs/promises';
+import {createRequire} from 'node:module';
+const sharp=createRequire(import.meta.url)('./.asset-tools/node_modules/sharp');
+const data=JSON.parse(await readFile('source-data.json','utf8'));
+for(let i=1;i<=data.properties.length;i++){for(const width of [480,960])await sharp(`dist/assets/originals/residence-${i}.jpg`).resize({width,withoutEnlargement:true}).webp({quality:82}).toFile(`dist/assets/residence-${i}${width===480?'-small':''}.webp`);}
+for(const [name,url] of [['logo.svg','https://savoirproperties.com/images/icons/logo.svg'],['london-original.jpg','https://mr1.homeflow-assets.co.uk/files/site_asset/image/6411/3246/London_panorama_Medium_.jpg']]){try{const response=await fetch(url,{signal:AbortSignal.timeout(15000)});if(!response.ok)throw Error(String(response.status));await writeFile('dist/assets/'+name,Buffer.from(await response.arrayBuffer()));console.log('Downloaded '+name);}catch(error){console.log('Asset unavailable '+name+': '+error.message);}}
+await sharp('dist/assets/originals/residence-1.jpg').resize({width:1500}).webp({quality:87}).toFile('dist/assets/hero.webp');
+try{await sharp('dist/assets/london-original.jpg').resize({width:1400,withoutEnlargement:true}).webp({quality:85}).toFile('dist/assets/london.webp');}catch{}
+const url='https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;1,400&family=Figtree:wght@400;500;600&display=swap';
+try{let css=await(await fetch(url,{headers:{'User-Agent':'Mozilla/5.0 Chrome/130.0.0.0 Safari/537.36'},signal:AbortSignal.timeout(10000)})).text();const matches=[...css.matchAll(/url\((https[^)]+)\)/g)];await Promise.all(matches.map(async(match,index)=>{const name=`font-${index}.woff2`,response=await fetch(match[1]);await writeFile('dist/assets/'+name,Buffer.from(await response.arrayBuffer()));css=css.replace(match[1],'assets/'+name);}));await writeFile('dist/fonts.css',css);console.log('Fonts stored locally');}catch(error){await writeFile('dist/fonts.css','/* System font fallback is available. */');console.log('Font fallback: '+error.message);}

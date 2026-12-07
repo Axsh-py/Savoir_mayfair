@@ -1,0 +1,1475 @@
+{
+  "asOf": "2026-11-26",
+  "contact": {
+    "website_url": "https://savoirproperties.com/",
+    "contact_page_url": "https://savoirproperties.com/contact-us",
+    "email": "info@savoirproperties.com",
+    "email_url": "mailto:info@savoirproperties.com",
+    "phone": "+971505074686",
+    "phone_url": "tel:+971505074686",
+    "whatsapp_url": "https://wa.me/971505074686",
+    "office_address": "Emaar Business Park, Bldg.4, Office 502, Shk. Zayed Road, Dubai",
+    "online_inquiries_enabled": false
+  },
+  "properties": [
+    {
+      "slug": "exclusive-upgraded-&-furnished-high-floor-2",
+      "title": "Exclusive | Upgraded & Furnished | High Floor",
+      "url": "https://savoirproperties.com/project/exclusive-upgraded-%26-furnished-high-floor-2",
+      "purpose": "sale",
+      "completion": "ready",
+      "property_type": "Apartment",
+      "bedrooms": 2,
+      "bedrooms_label": "2 bedrooms",
+      "bathrooms": 3,
+      "price": 2650000,
+      "currency": "AED",
+      "price_label": "AED 2,650,000",
+      "rent_period": null,
+      "location": {
+        "community": "Jumeirah Beach Residence",
+        "sub_community": "Rimal",
+        "city": "Dubai",
+        "label": "Rimal, Jumeirah Beach Residence, Dubai"
+      },
+      "photo": "https://static.shared.propertyfinder.ae/media/images/listing/8SCWTD854W2913PHXS6E3A4HZ0/4ba90ffc-54a2-4d3a-9614-b69f5be781a1/original.jpg?v=b9a5fa4ac61a2dcc05c0675dadb3d713",
+      "map_point": {
+        "lat": 25.0778,
+        "lng": 55.13518,
+        "precision": "area",
+        "radius_m": 661,
+        "area": "Jumeirah Beach Residence"
+      },
+      "reference_number": "219943-28155964-2",
+      "permit_number": "_",
+      "building": null,
+      "size_sqft": 1396,
+      "price_per_sqft_aed": 1898,
+      "amenities": [
+        "BA",
+        "BK",
+        "BW",
+        "CP",
+        "LB",
+        "SE",
+        "SP",
+        "SY"
+      ],
+      "photos": [
+        "https://static.shared.propertyfinder.ae/media/images/listing/8SCWTD854W2913PHXS6E3A4HZ0/4ba90ffc-54a2-4d3a-9614-b69f5be781a1/original.jpg?v=b9a5fa4ac61a2dcc05c0675dadb3d713",
+        "https://static.shared.propertyfinder.ae/media/images/listing/8SCWTD854W2913PHXS6E3A4HZ0/fa70f244-4835-435a-a539-c61f7beab3b4/original.jpg?v=c3014952eac4c3c474933e0c033381a0",
+        "https://static.shared.propertyfinder.ae/media/images/listing/8SCWTD854W2913PHXS6E3A4HZ0/67571795-6917-4a5f-bb3c-58703e09625e/original.jpg?v=16a731c01dab66406bd22253c9dfb549",
+        "https://static.shared.propertyfinder.ae/media/images/listing/8SCWTD854W2913PHXS6E3A4HZ0/3e1d0f64-4ef9-4afc-8589-ce34ebb76fbc/original.jpg?v=863dbcabf045503e7ac63da014a2d0e4",
+        "https://static.shared.propertyfinder.ae/media/images/listing/8SCWTD854W2913PHXS6E3A4HZ0/5c34600f-414d-4617-8247-e1973d6c908a/original.jpg?v=e5f90e68152db7bac3c64ea3ad4fa208",
+        "https://static.shared.propertyfinder.ae/media/images/listing/8SCWTD854W2913PHXS6E3A4HZ0/cc341bc4-2c85-420e-a1b4-44eb92eb67b4/original.jpg?v=56239bb1cf1f568c18a0cf66a52483bd",
+        "https://static.shared.propertyfinder.ae/media/images/listing/8SCWTD854W2913PHXS6E3A4HZ0/94fef906-ff45-4b5a-a202-85f15d70e86d/original.jpg?v=8626c50c6f14768f248189e8d1fca18c",
+        "https://static.shared.propertyfinder.ae/media/images/listing/8SCWTD854W2913PHXS6E3A4HZ0/bd753d2e-75bb-4d82-9fa3-32642202138e/original.jpg?v=a7d372259f946981f43903385dc5d1f5",
+        "https://static.shared.propertyfinder.ae/media/images/listing/8SCWTD854W2913PHXS6E3A4HZ0/ff540018-2a48-4ae2-81da-742dc478c757/original.jpg?v=b35897216ded9ac747bf6aa368566ec4",
+        "https://static.shared.propertyfinder.ae/media/images/listing/8SCWTD854W2913PHXS6E3A4HZ0/62c8c1fb-b406-4db9-a69d-3647df6740a7/original.jpg?v=7dea1a1c86d708de2ac52fe03840decc",
+        "https://static.shared.propertyfinder.ae/media/images/listing/8SCWTD854W2913PHXS6E3A4HZ0/acdd6fc6-daba-4f51-8e31-95d312fbdd54/original.jpg?v=ca4c42a8d19ea8b89738ffa2f767e860",
+        "https://static.shared.propertyfinder.ae/media/images/listing/8SCWTD854W2913PHXS6E3A4HZ0/13ce24d5-3ab9-4b9a-84d9-934aaae74356/original.jpg?v=868da6873cb8573a3340a6d3eaaab23b"
+      ],
+      "floor_plan_url": null,
+      "description": "Savoir Privé Properties proudly presents this exclusive 2-bedroom apartment in Rimal 4, Jumeirah Beach Residence. Set on a high floor, this furnished home spans 1,395 sq. ft. and features upgraded interiors in a vibrant beachside location.\n\nTwo bedrooms and three bathrooms provide comfort for residents and guests. The spacious layout offers room for relaxing, dining and entertaining, while upgraded finishes and furnishings create a welcoming home.\n\nEnjoy JBR’s coastal lifestyle, with The Walk, beachfront restaurants, cafés and retail nearby. Rimal 4 combines an established residential setting with the convenience of having beach days and evenings out close to home.\n\nProperty Details:\n\n• 2 Bedrooms\n• 3 Bathrooms\n• BUA: 1,395 sq. ft.\n• High Floor\n• Furnished\n• Upgraded Interiors\n• Exclusive Listing\n• Spacious Layout\n• Rimal 4, Jumeirah Beach Residence\n\nCommunity Highlights:\n\n• Beachside Community\n• Close to The Walk at JBR\n• Beachfront Dining & Cafés\n• Nearby Retail & Leisure Destinations\n• Walkable Coastal Neighbourhood\n\nAbout Us:\n\nSavoir Privé Properties (ORN 25900) is a boutique agency based in Emaar Business Park 4, Office 502A, specializing in luxury real estate across local and international markets.\n\nAs members of Leading Real Estate Companies of the World, we provide exclusive access to premium properties and global services.\n\nContact Savoir Properties to find your perfect home.",
+      "agent": {
+        "name": "Nain Mendoza",
+        "email": "nain@savoirproperties.com",
+        "phone": "+971528770591",
+        "whatsapp_url": "https://wa.me/971528770591"
+      },
+      "updated_at": "2026-11-25 14:11:12",
+      "similar_properties": [
+        {
+          "slug": "full-sea-view-private-beach-unfurnished",
+          "title": "Full Sea View | Private Beach | Unfurnished",
+          "url": "https://savoirproperties.com/project/full-sea-view-private-beach-unfurnished",
+          "purpose": "rent",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 2,
+          "bedrooms_label": "2 bedrooms",
+          "bathrooms": 3,
+          "price": 179999,
+          "currency": "AED",
+          "price_label": "AED 179,999",
+          "rent_period": null,
+          "location": {
+            "community": "Jumeirah Beach Residence",
+            "sub_community": "2612",
+            "city": null,
+            "label": "2612, Jumeirah Beach Residence"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/Z97DQWR733W51RNAEH8DY9BV20/2c2d0661-1bf5-4c7c-8aba-747736be16a6/original.jpg?v=73beefceffe2c726887eb4468e20f609",
+          "map_point": {
+            "lat": 25.0778,
+            "lng": 55.13518,
+            "precision": "area",
+            "radius_m": 661,
+            "area": "Jumeirah Beach Residence"
+          }
+        },
+        {
+          "slug": "full-sea-view-private-beach-spacious-2-br",
+          "title": "Full Sea View | Private Beach | Spacious 2 BR",
+          "url": "https://savoirproperties.com/project/full-sea-view-private-beach-spacious-2-br",
+          "purpose": "rent",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 2,
+          "bedrooms_label": "2 bedrooms",
+          "bathrooms": 3,
+          "price": 279000,
+          "currency": "AED",
+          "price_label": "AED 279,000",
+          "rent_period": null,
+          "location": {
+            "community": "Jumeirah Beach Residence",
+            "sub_community": "1494",
+            "city": null,
+            "label": "1494, Jumeirah Beach Residence"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/4M8APW8KS7TV3PKB2HWN6GZ08W/b8ff8726-ad23-46a4-9d8f-c5e9993e6bfa/original.jpg?v=534a3ecb4bb4b7be315c157623c1c393",
+          "map_point": {
+            "lat": 25.0778,
+            "lng": 55.13518,
+            "precision": "area",
+            "radius_m": 661,
+            "area": "Jumeirah Beach Residence"
+          }
+        },
+        {
+          "slug": "full-marina-view-fully-renovated-furnished",
+          "title": "FULL MARINA VIEW | FULLY RENOVATED | FURNISHED",
+          "url": "https://savoirproperties.com/project/full-marina-view-fully-renovated-furnished",
+          "purpose": "sale",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 4,
+          "bedrooms_label": "4 bedrooms",
+          "bathrooms": 5,
+          "price": 6199999,
+          "currency": "AED",
+          "price_label": "AED 6,199,999",
+          "rent_period": null,
+          "location": {
+            "community": "Jumeirah Beach Residence",
+            "sub_community": "1499",
+            "city": null,
+            "label": "1499, Jumeirah Beach Residence"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/K9D20WS5VZC8G5G6RK88KVZJXR/7371d3fd-8720-4468-a0de-c39259337a18/original.jpg?v=21acf3efce49bfb444819dce242ab4ef",
+          "map_point": {
+            "lat": 25.0778,
+            "lng": 55.13518,
+            "precision": "area",
+            "radius_m": 661,
+            "area": "Jumeirah Beach Residence"
+          }
+        },
+        {
+          "slug": "marina-view-high-floor-option-for-bills-inc",
+          "title": "Marina View | High Floor | Option for Bills Inc",
+          "url": "https://savoirproperties.com/project/marina-view-high-floor-option-for-bills-inc",
+          "purpose": "rent",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 1,
+          "bedrooms_label": "1 bedroom",
+          "bathrooms": 2,
+          "price": 159998,
+          "currency": "AED",
+          "price_label": "AED 159,998",
+          "rent_period": null,
+          "location": {
+            "community": "Jumeirah Beach Residence",
+            "sub_community": "1495",
+            "city": null,
+            "label": "1495, Jumeirah Beach Residence"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/ZE3FQJ4YKKY6QBK1VSW612K8Y8/91d182a8-102b-4c9e-af9b-906b775a8e59/original.jpg?v=6cd90635aaf9044f885365f5c62a9049",
+          "map_point": {
+            "lat": 25.0778,
+            "lng": 55.13518,
+            "precision": "area",
+            "radius_m": 661,
+            "area": "Jumeirah Beach Residence"
+          }
+        },
+        {
+          "slug": "full-sea-view-large-layout-vacant",
+          "title": "Full Sea View | Large Layout | Vacant",
+          "url": "https://savoirproperties.com/project/full-sea-view-large-layout-vacant",
+          "purpose": "sale",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 2,
+          "bedrooms_label": "2 bedrooms",
+          "bathrooms": 2,
+          "price": 2799999,
+          "currency": "AED",
+          "price_label": "AED 2,799,999",
+          "rent_period": null,
+          "location": {
+            "community": "Jumeirah Beach Residence",
+            "sub_community": "1498",
+            "city": null,
+            "label": "1498, Jumeirah Beach Residence"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/VM9XP5941FRECRHH67E5SZ3GM0/7ef9035c-fee6-49e3-b211-2a16f5776bc3/original.jpg?v=0b8e0992c46b2437fb4b169bcf3ac183",
+          "map_point": {
+            "lat": 25.0778,
+            "lng": 55.13518,
+            "precision": "area",
+            "radius_m": 661,
+            "area": "Jumeirah Beach Residence"
+          }
+        },
+        {
+          "slug": "2-+maid's-partial-sea-view-private-beach",
+          "title": "2 +Maid's | Partial Sea View | Private Beach",
+          "url": "https://savoirproperties.com/project/2-%2Bmaid's-partial-sea-view-private-beach",
+          "purpose": "rent",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 2,
+          "bedrooms_label": "2 bedrooms",
+          "bathrooms": 3,
+          "price": 190000,
+          "currency": "AED",
+          "price_label": "AED 190,000",
+          "rent_period": null,
+          "location": {
+            "community": "Jumeirah Beach Residence",
+            "sub_community": "2612",
+            "city": null,
+            "label": "2612, Jumeirah Beach Residence"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/HSKWY6EN9H17X6F04TCS3D7S6M/b15e98a4-a4fd-4042-837c-07974e75bb1c/original.jpg?v=cad90a3781fa3d4121331581bc82275e",
+          "map_point": {
+            "lat": 25.0778,
+            "lng": 55.13518,
+            "precision": "area",
+            "radius_m": 661,
+            "area": "Jumeirah Beach Residence"
+          }
+        }
+      ],
+      "localPhoto": "assets/residence-1.webp"
+    },
+    {
+      "slug": "sea-view-furnished-2-br-high-floor-2",
+      "title": "Sea View | Furnished 2 BR | High Floor",
+      "url": "https://savoirproperties.com/project/sea-view-furnished-2-br-high-floor-2",
+      "purpose": "sale",
+      "completion": "ready",
+      "property_type": "Apartment",
+      "bedrooms": 2,
+      "bedrooms_label": "2 bedrooms",
+      "bathrooms": 3,
+      "price": 2900000,
+      "currency": "AED",
+      "price_label": "AED 2,900,000",
+      "rent_period": null,
+      "location": {
+        "community": "Dubai Marina",
+        "sub_community": "Princess Tower",
+        "city": "Dubai",
+        "label": "Princess Tower, Dubai Marina, Dubai"
+      },
+      "photo": "https://static.shared.propertyfinder.ae/media/images/listing/BK9AMJBWY4HWWKJCXDF65KV8BC/369db32a-c641-4606-b818-80a1426afad1/original.jpg?v=615ab83bd794ee8fb0ba3013004d2527",
+      "map_point": {
+        "lat": 25.07864,
+        "lng": 55.13525,
+        "precision": "area",
+        "radius_m": 1710,
+        "area": "Dubai Marina"
+      },
+      "reference_number": "221558-28155964-1",
+      "permit_number": "_",
+      "building": null,
+      "size_sqft": 1179,
+      "price_per_sqft_aed": 2460,
+      "amenities": [
+        "BA",
+        "BK",
+        "BW",
+        "CP",
+        "LB",
+        "SP",
+        "SY"
+      ],
+      "photos": [
+        "https://static.shared.propertyfinder.ae/media/images/listing/BK9AMJBWY4HWWKJCXDF65KV8BC/369db32a-c641-4606-b818-80a1426afad1/original.jpg?v=615ab83bd794ee8fb0ba3013004d2527",
+        "https://static.shared.propertyfinder.ae/media/images/listing/BK9AMJBWY4HWWKJCXDF65KV8BC/5614cf5c-fcc3-4024-9863-c4b9f3f20614/original.jpg?v=927504c86467bb89cbe71323f62f17d2",
+        "https://static.shared.propertyfinder.ae/media/images/listing/BK9AMJBWY4HWWKJCXDF65KV8BC/4ebecee9-2987-4754-94a9-1fc1f9490e13/original.jpg?v=133a677ea0cdc8c3d13c5de615f20d42",
+        "https://static.shared.propertyfinder.ae/media/images/listing/BK9AMJBWY4HWWKJCXDF65KV8BC/ae00e2d4-1506-45bc-a753-7e26a7580890/original.jpg?v=2f149cb6058e6486213deb9978d6d330",
+        "https://static.shared.propertyfinder.ae/media/images/listing/BK9AMJBWY4HWWKJCXDF65KV8BC/1dca2aeb-11b2-4b39-94b4-b22f2781e297/original.jpg?v=564ee2d20c94fbecf99641c0f16fd40e",
+        "https://static.shared.propertyfinder.ae/media/images/listing/BK9AMJBWY4HWWKJCXDF65KV8BC/7a8791ca-8af5-4653-98e6-bd7d70705f46/original.jpg?v=6e9d2e5867a2a68826d8d69f9c69cee7",
+        "https://static.shared.propertyfinder.ae/media/images/listing/BK9AMJBWY4HWWKJCXDF65KV8BC/2ada151c-7a31-4541-a9e8-76ca7d656167/original.jpg?v=dddea0095c39b919c574e6040b0e4e56",
+        "https://static.shared.propertyfinder.ae/media/images/listing/BK9AMJBWY4HWWKJCXDF65KV8BC/f3859f51-01aa-4a48-93df-16588d7f8fb5/original.jpg?v=a5f62bd3b2f27c05fd654e3b789fed38",
+        "https://static.shared.propertyfinder.ae/media/images/listing/BK9AMJBWY4HWWKJCXDF65KV8BC/c5857433-905a-4fc3-a261-ae9f2aa2adfe/original.jpg?v=1dc10d01729b01b6e771a1de2e4894b2",
+        "https://static.shared.propertyfinder.ae/media/images/listing/BK9AMJBWY4HWWKJCXDF65KV8BC/3767d43f-e090-44dc-8598-147aa4912653/original.jpg?v=eed87495ff1b54183f38035d87b43843",
+        "https://static.shared.propertyfinder.ae/media/images/listing/BK9AMJBWY4HWWKJCXDF65KV8BC/6257234a-082a-48a9-89aa-4e4171e09bdd/original.jpg?v=4716f12338681b78278881907a8807ac",
+        "https://static.shared.propertyfinder.ae/media/images/listing/BK9AMJBWY4HWWKJCXDF65KV8BC/e5727476-d7d1-402e-8509-f54bbb1ddcfc/original.jpg?v=d36c96a9b7fbba3ff8db37157d8f260e"
+      ],
+      "floor_plan_url": null,
+      "description": "Savoir Privé Properties proudly presents this exclusive 2-bedroom apartment for rent in Princess Tower, Dubai Marina. Spanning 1,178 sq. ft. on a high floor, this residence combines sea views with generous living space.\n\nTwo bedrooms and three bathrooms provide comfort for residents and guests. The versatile layout offers room to relax, dine and entertain, while the elevated sea outlook creates an attractive backdrop to everyday living.\n\nEnjoy a Dubai Marina lifestyle close to Marina Walk, JBR Beach and waterfront restaurants. Nearby shopping, leisure destinations and connections to Sheikh Zayed Road make this an appealing rental home in an established coastal community.\n\nProperty Details:\n• Sea View\n• 2 Bedrooms\n• 3 Bathrooms\n• BUA: 1,178 sq. ft.\n• High Floor\n• Exclusive Listing\n• Generous Living Space\n• Versatile Layout\n• Available for Rent\n• Princess Tower, Dubai Marina\n\nCommunity Highlights:\n• Swimming Pool\n• Fully Equipped Gym\n• Children’s Play Area\n• 24-Hour Security\n• Close to Marina Walk & JBR Beach\n• Nearby Retail & Dining\n\nAbout Us:\nSavoir Privé Properties (ORN 25900) is a boutique agency based in Emaar Business Park 4, Office 502A, specializing in luxury real estate across local and international markets.\n\nAs members of Leading Real Estate Companies of the World, we provide exclusive access to premium properties and global services.\n\nContact Savoir Properties to find your perfect home.",
+      "agent": {
+        "name": "Nain Mendoza",
+        "email": "nain@savoirproperties.com",
+        "phone": "+971528770591",
+        "whatsapp_url": "https://wa.me/971528770591"
+      },
+      "updated_at": "2026-11-23 06:11:14",
+      "similar_properties": [
+        {
+          "slug": "unfurnished-szr-views-near-metro-marina",
+          "title": "Unfurnished | SZR Views | Near Metro | Marina",
+          "url": "https://savoirproperties.com/project/unfurnished-szr-views-near-metro-marina",
+          "purpose": "rent",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 1,
+          "bedrooms_label": "1 bedroom",
+          "bathrooms": 2,
+          "price": 84999,
+          "currency": "AED",
+          "price_label": "AED 84,999",
+          "rent_period": null,
+          "location": {
+            "community": "Dubai Marina",
+            "sub_community": "1125",
+            "city": null,
+            "label": "1125, Dubai Marina"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/G5WTX33YWAHNYWHK2F50W1FFF0/1d9bc3b2-af9b-4b90-9b30-0f5b4e0a5239/original.jpg?v=4d412c31f752dec9d97fb23b81cbf0a1",
+          "map_point": {
+            "lat": 25.07864,
+            "lng": 55.13525,
+            "precision": "area",
+            "radius_m": 1710,
+            "area": "Dubai Marina"
+          }
+        },
+        {
+          "slug": "partially-upgraded-spacious-furnished-2-br",
+          "title": "Partially Upgraded | Spacious | Furnished 2 BR",
+          "url": "https://savoirproperties.com/project/partially-upgraded-spacious-furnished-2-br",
+          "purpose": "sale",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 2,
+          "bedrooms_label": "2 bedrooms",
+          "bathrooms": 2,
+          "price": 2150000,
+          "currency": "AED",
+          "price_label": "AED 2,150,000",
+          "rent_period": null,
+          "location": {
+            "community": "Dubai Marina",
+            "sub_community": "1022",
+            "city": null,
+            "label": "1022, Dubai Marina"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/1VDWJYXSJQGY35GQD0RPF5C66W/22589f81-aced-42c5-89f4-2e0990437bd8/original.jpg?v=34c64624cb8bd08a5a86bf813025ce7a",
+          "map_point": {
+            "lat": 25.07864,
+            "lng": 55.13525,
+            "precision": "area",
+            "radius_m": 1710,
+            "area": "Dubai Marina"
+          }
+        },
+        {
+          "slug": "op-+-5--largest-layout-high-floor",
+          "title": "OP + 5% | Largest Layout | High Floor",
+          "url": "https://savoirproperties.com/project/op-%2B-5--largest-layout-high-floor",
+          "purpose": "sale",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 2,
+          "bedrooms_label": "2 bedrooms",
+          "bathrooms": 3,
+          "price": 4299999,
+          "currency": "AED",
+          "price_label": "AED 4,299,999",
+          "rent_period": null,
+          "location": {
+            "community": "Dubai Marina",
+            "sub_community": "2531",
+            "city": null,
+            "label": "2531, Dubai Marina"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/VQ7C9CMSMJYBRM01WR1S3H3PTW/3863d502-56aa-4433-af35-63d7634cef77/original.jpg?v=8464665468115989a7d4f5010b290401",
+          "map_point": {
+            "lat": 25.07864,
+            "lng": 55.13525,
+            "precision": "area",
+            "radius_m": 1710,
+            "area": "Dubai Marina"
+          }
+        },
+        {
+          "slug": "partial-marina-view-large-1-bed-balcony",
+          "title": "Partial Marina View | Large 1 Bed | Balcony",
+          "url": "https://savoirproperties.com/project/partial-marina-view-large-1-bed-balcony",
+          "purpose": "rent",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 1,
+          "bedrooms_label": "1 bedroom",
+          "bathrooms": 2,
+          "price": 104999,
+          "currency": "AED",
+          "price_label": "AED 104,999",
+          "rent_period": null,
+          "location": {
+            "community": "Dubai Marina",
+            "sub_community": "1125",
+            "city": null,
+            "label": "1125, Dubai Marina"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/NJWSK0YKDZPSD9WPNH7BNJ18VM/f9341024-1149-49f0-a735-e80f64ef19b6/original.jpg?v=8bb55d8c4c1ef5a0a90eaf925651127a",
+          "map_point": {
+            "lat": 25.07864,
+            "lng": 55.13525,
+            "precision": "area",
+            "radius_m": 1710,
+            "area": "Dubai Marina"
+          }
+        },
+        {
+          "slug": "high-floor-upgraded-best-deal",
+          "title": "High Floor | Upgraded | Best Deal",
+          "url": "https://savoirproperties.com/project/high-floor-upgraded-best-deal",
+          "purpose": "sale",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 3,
+          "bedrooms_label": "3 bedrooms",
+          "bathrooms": 4,
+          "price": 2650000,
+          "currency": "AED",
+          "price_label": "AED 2,650,000",
+          "rent_period": null,
+          "location": {
+            "community": "Dubai Marina",
+            "sub_community": "1049",
+            "city": null,
+            "label": "1049, Dubai Marina"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/NFW8AAP4SE97C19WEM2GS0RKSR/0ca012d9-e87d-4489-9c52-a4c91e0991c1/original.jpg?v=83f19260fac535e433fcce2bea2f41d4",
+          "map_point": {
+            "lat": 25.07864,
+            "lng": 55.13525,
+            "precision": "area",
+            "radius_m": 1710,
+            "area": "Dubai Marina"
+          }
+        },
+        {
+          "slug": "exclusive-full-marina-view-prime-unit",
+          "title": "Exclusive | Full Marina View | Prime Unit",
+          "url": "https://savoirproperties.com/project/exclusive-full-marina-view-prime-unit",
+          "purpose": "rent",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 2,
+          "bedrooms_label": "2 bedrooms",
+          "bathrooms": 3,
+          "price": 173000,
+          "currency": "AED",
+          "price_label": "AED 173,000",
+          "rent_period": null,
+          "location": {
+            "community": "Dubai Marina",
+            "sub_community": "1125",
+            "city": null,
+            "label": "1125, Dubai Marina"
+          },
+          "photo": null,
+          "map_point": {
+            "lat": 25.07864,
+            "lng": 55.13525,
+            "precision": "area",
+            "radius_m": 1710,
+            "area": "Dubai Marina"
+          }
+        }
+      ],
+      "localPhoto": "assets/residence-2.webp",
+      "display_photo_url": "https://static.shared.propertyfinder.ae/media/images/listing/BK9AMJBWY4HWWKJCXDF65KV8BC/4ebecee9-2987-4754-94a9-1fc1f9490e13/original.jpg?v=133a677ea0cdc8c3d13c5de615f20d42"
+    },
+    {
+      "slug": "pool-and-lagoon-view-multiple-options-available",
+      "title": "Pool and Lagoon View | Multiple Options Available",
+      "url": "https://savoirproperties.com/project/pool-and-lagoon-view-multiple-options-available",
+      "purpose": "sale",
+      "completion": "ready",
+      "property_type": "Apartment",
+      "bedrooms": 2,
+      "bedrooms_label": "2 bedrooms",
+      "bathrooms": 3,
+      "price": 2700000,
+      "currency": "AED",
+      "price_label": "AED 2,700,000",
+      "rent_period": null,
+      "location": {
+        "community": "Mohammed Bin Rashid City",
+        "sub_community": "Sobha Hartland",
+        "city": "Dubai",
+        "label": "Sobha Hartland, Mohammed Bin Rashid City, Dubai"
+      },
+      "photo": "https://static.shared.propertyfinder.ae/media/images/listing/R5JPTJ16RCN7RS1F9EVSMD3W8C/26ebedd3-f7f3-4307-9258-fc235cad000d/original.jpg?v=c5996c1b5dc7b19035d33f1dde53e508",
+      "map_point": {
+        "lat": 25.16406,
+        "lng": 55.28566,
+        "precision": "area",
+        "radius_m": 1670,
+        "area": "Mohammed Bin Rashid City"
+      },
+      "reference_number": "223465-26501245",
+      "permit_number": "_",
+      "building": null,
+      "size_sqft": 1277,
+      "price_per_sqft_aed": 2114,
+      "amenities": [
+        "BA",
+        "BK",
+        "BW",
+        "CP",
+        "LB",
+        "SP",
+        "SY",
+        "VW"
+      ],
+      "photos": [
+        "https://static.shared.propertyfinder.ae/media/images/listing/R5JPTJ16RCN7RS1F9EVSMD3W8C/26ebedd3-f7f3-4307-9258-fc235cad000d/original.jpg?v=c5996c1b5dc7b19035d33f1dde53e508",
+        "https://static.shared.propertyfinder.ae/media/images/listing/R5JPTJ16RCN7RS1F9EVSMD3W8C/1562a6fb-03cb-4c6f-b2a8-3469c7cf601d/original.jpg?v=310e99efff333d532bb3b5f9ad356c61",
+        "https://static.shared.propertyfinder.ae/media/images/listing/R5JPTJ16RCN7RS1F9EVSMD3W8C/911e122a-c4cd-4108-91de-d3c465618139/original.jpg?v=3f41a12bd0e2cae568a671adde142d0e",
+        "https://static.shared.propertyfinder.ae/media/images/listing/R5JPTJ16RCN7RS1F9EVSMD3W8C/1e252c7c-5771-4983-8d4e-15790ffe5602/original.jpg?v=84ffa6cf37a72fcd5173d746b03b42c4",
+        "https://static.shared.propertyfinder.ae/media/images/listing/R5JPTJ16RCN7RS1F9EVSMD3W8C/d22a5f54-ebdd-48a0-b9a3-40f4755928f2/original.jpg?v=7fb4811bfbd42f2cb61420d67f981e6b",
+        "https://static.shared.propertyfinder.ae/media/images/listing/R5JPTJ16RCN7RS1F9EVSMD3W8C/8ed0ba3e-fb78-42cc-82ee-1f8f76641a6d/original.jpg?v=12feda9cf1da51b597c07beda983057d",
+        "https://static.shared.propertyfinder.ae/media/images/listing/R5JPTJ16RCN7RS1F9EVSMD3W8C/6897290a-a3f3-4f89-8752-0703d388d04e/original.jpg?v=fb8ef03bb1beef90b417b9d09644e9b9",
+        "https://static.shared.propertyfinder.ae/media/images/listing/R5JPTJ16RCN7RS1F9EVSMD3W8C/bd09e560-1b94-40db-b9f9-745c11bd2254/original.jpg?v=70850662fbaccd2bb1e14a6d2f874279",
+        "https://static.shared.propertyfinder.ae/media/images/listing/R5JPTJ16RCN7RS1F9EVSMD3W8C/c36269e4-d89b-4c84-811a-fa840a625a66/original.jpg?v=ae098eaed2c98940e1241a622b3ef284",
+        "https://static.shared.propertyfinder.ae/media/images/listing/R5JPTJ16RCN7RS1F9EVSMD3W8C/0dfe1749-5f17-40cc-8b01-816bfc67aff8/original.jpg?v=737bf5bd3a6176a447d69a0b33916b78",
+        "https://static.shared.propertyfinder.ae/media/images/listing/R5JPTJ16RCN7RS1F9EVSMD3W8C/38ddd4bf-bf91-449e-ba54-8416f41af328/original.jpg?v=8bccd0b68cea4fb992819f18944fbb98",
+        "https://static.shared.propertyfinder.ae/media/images/listing/R5JPTJ16RCN7RS1F9EVSMD3W8C/9a115ef6-2b38-4a74-938e-3acdbc84eee0/original.jpg?v=e69d7d132b008d4f2ae6d72242264243"
+      ],
+      "floor_plan_url": null,
+      "description": "Savoir Privé Properties showcases this apartment with pool views in Crest Grande Tower B, Sobha Hartland. Offering two bedrooms, three bathrooms and 1,275 sq. ft., this unfurnished home provides generous space to personalise.\n\nThe layout offers room for relaxing, dining and entertaining, with two bedrooms providing private accommodation. Three bathrooms add convenience for residents and guests, while the unfurnished interiors give you the freedom to select furniture and décor that reflect your style. With 1,275 sq. ft. available, you can plan living and dining arrangements that balance comfort, storage and how you like to spend your time at home.\n\nFor those seeking a pool-view apartment in Sobha Hartland, this Crest Grande Tower B residence combines a distinctive outlook with practical proportions. Multiple options are available to explore, helping you find a home that suits your needs. Pool views add a pleasant backdrop to home life.\n\nProperty Details:\n• Pool view\n• 2 Bedrooms\n• 3 Bathrooms\n• BUA: 1,275 sq. ft.\n• Unfurnished\n• Generous layout\n• Multiple options available\n• Crest Grande Tower B\n• Sobha Hartland\n\nAbout Us:\nSavoir Privé Properties (ORN 25900) is a boutique agency based in Emaar Business Park 4, Office 502A, specializing in luxury real estate across local and international markets.\n\nAs members of Leading Real Estate Companies of the World, we provide exclusive access to premium properties and global services.\n\nContact Savoir Properties to find your perfect home.",
+      "agent": {
+        "name": "Sabeehah Omar",
+        "email": "sabeehah@savoirproperties.com",
+        "phone": "+971585027861",
+        "whatsapp_url": "https://wa.me/971585027861"
+      },
+      "updated_at": "2026-11-17 14:11:10",
+      "similar_properties": [
+        {
+          "slug": "high-floor-spacious-layout-panoramic-view",
+          "title": "High Floor | Spacious Layout | Panoramic View",
+          "url": "https://savoirproperties.com/project/high-floor-spacious-layout-panoramic-view",
+          "purpose": "rent",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 3,
+          "bedrooms_label": "3 bedrooms",
+          "bathrooms": 4,
+          "price": 220000,
+          "currency": "AED",
+          "price_label": "AED 220,000",
+          "rent_period": null,
+          "location": {
+            "community": "Mohammed Bin Rashid City",
+            "sub_community": "35",
+            "city": null,
+            "label": "35, Mohammed Bin Rashid City"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/ZQJH8GFTK53K2CNDF39PTYT0Y8/00f765db-8c4c-415b-90de-ec9015019a3b/original.jpg?v=46662a4bc88e445ea2f79442379d8b6e",
+          "map_point": {
+            "lat": 25.16406,
+            "lng": 55.28566,
+            "precision": "area",
+            "radius_m": 1670,
+            "area": "Mohammed Bin Rashid City"
+          }
+        },
+        {
+          "slug": "high-floor-lagoon-view-spacious-3-br",
+          "title": "High Floor | Lagoon View | Spacious 3 BR",
+          "url": "https://savoirproperties.com/project/high-floor-lagoon-view-spacious-3-br",
+          "purpose": "rent",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 3,
+          "bedrooms_label": "3 bedrooms",
+          "bathrooms": 4,
+          "price": 220000,
+          "currency": "AED",
+          "price_label": "AED 220,000",
+          "rent_period": null,
+          "location": {
+            "community": "Mohammed Bin Rashid City",
+            "sub_community": "35",
+            "city": null,
+            "label": "35, Mohammed Bin Rashid City"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/50FEZT831MHJKBDCJ5XM9VVBSM/2f9cce45-6e16-4b37-8756-a3562036f269/original.jpg?v=ea7689919598f56f1f549affb8d4986b",
+          "map_point": {
+            "lat": 25.16406,
+            "lng": 55.28566,
+            "precision": "area",
+            "radius_m": 1670,
+            "area": "Mohammed Bin Rashid City"
+          }
+        },
+        {
+          "slug": "2-en-suite-beds-+-study-room-furnished-vacant",
+          "title": "2 En-suite Beds + Study Room | Furnished | Vacant",
+          "url": "https://savoirproperties.com/project/2-en-suite-beds-%2B-study-room-furnished-vacant",
+          "purpose": "sale",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 2,
+          "bedrooms_label": "2 bedrooms",
+          "bathrooms": 3,
+          "price": 2350000,
+          "currency": "AED",
+          "price_label": "AED 2,350,000",
+          "rent_period": null,
+          "location": {
+            "community": "Mohammed Bin Rashid City",
+            "sub_community": "35",
+            "city": null,
+            "label": "35, Mohammed Bin Rashid City"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/YVZN9NBZYC39XE7BRKQ3DHPE3R/d2f94496-9d04-48e8-b52c-4ef29296303b/original.jpg?v=9a15a7d41e6668bf8e6ec3c432d45ce4",
+          "map_point": {
+            "lat": 25.16406,
+            "lng": 55.28566,
+            "precision": "area",
+            "radius_m": 1670,
+            "area": "Mohammed Bin Rashid City"
+          }
+        },
+        {
+          "slug": "mid-floor-spacious-2br-stunning-view",
+          "title": "Mid Floor | Spacious 2BR | Stunning View",
+          "url": "https://savoirproperties.com/project/mid-floor-spacious-2br-stunning-view",
+          "purpose": "rent",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 2,
+          "bedrooms_label": "2 bedrooms",
+          "bathrooms": 2,
+          "price": 100000,
+          "currency": "AED",
+          "price_label": "AED 100,000",
+          "rent_period": null,
+          "location": {
+            "community": "Mohammed Bin Rashid City",
+            "sub_community": "35",
+            "city": null,
+            "label": "35, Mohammed Bin Rashid City"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/82TZR3P2Q539Y2TNYQN30MA7PC/cff9ee6e-fe2a-47f5-b38e-3c243403208e/original.jpg?v=17ba2bf33612319432227a02fd9ffa1e",
+          "map_point": {
+            "lat": 25.16406,
+            "lng": 55.28566,
+            "precision": "area",
+            "radius_m": 1670,
+            "area": "Mohammed Bin Rashid City"
+          }
+        },
+        {
+          "slug": "spacious-2-br-ready-to-move-fully-furnished",
+          "title": "Spacious 2 BR | Ready to Move | Fully Furnished",
+          "url": "https://savoirproperties.com/project/spacious-2-br-ready-to-move-fully-furnished",
+          "purpose": "rent",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 2,
+          "bedrooms_label": "2 bedrooms",
+          "bathrooms": 2,
+          "price": 109000,
+          "currency": "AED",
+          "price_label": "AED 109,000",
+          "rent_period": null,
+          "location": {
+            "community": "Mohammed Bin Rashid City",
+            "sub_community": "35",
+            "city": null,
+            "label": "35, Mohammed Bin Rashid City"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/GH737T7EPMQ2EMMGYZHPGPA8NG/e737eb02-da54-4a7a-9baf-ead3ef3c8e37/original.jpg?v=a3440285aee3c489f6b0a84a46416d32",
+          "map_point": {
+            "lat": 25.16406,
+            "lng": 55.28566,
+            "precision": "area",
+            "radius_m": 1670,
+            "area": "Mohammed Bin Rashid City"
+          }
+        },
+        {
+          "slug": "road-facing-vacant-high-visibility",
+          "title": "Road-Facing | Vacant | High Visibility",
+          "url": "https://savoirproperties.com/project/road-facing-vacant-high-visibility",
+          "purpose": "rent",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 0,
+          "bedrooms_label": "Studio",
+          "bathrooms": 0,
+          "price": 320000,
+          "currency": "AED",
+          "price_label": "AED 320,000",
+          "rent_period": null,
+          "location": {
+            "community": "Mohammed Bin Rashid City",
+            "sub_community": "35",
+            "city": null,
+            "label": "35, Mohammed Bin Rashid City"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/VBCJTZTKHWQSHMA335TXQGWGDC/7c53250b-0115-4f24-a088-c3b3b15d2ea0/original.jpg?v=b1d6e38aa45e37af3e80af57c534f782",
+          "map_point": {
+            "lat": 25.16406,
+            "lng": 55.28566,
+            "precision": "area",
+            "radius_m": 1670,
+            "area": "Mohammed Bin Rashid City"
+          }
+        }
+      ],
+      "localPhoto": "assets/residence-3.webp",
+      "display_photo_url": "https://static.shared.propertyfinder.ae/media/images/listing/R5JPTJ16RCN7RS1F9EVSMD3W8C/1e252c7c-5771-4983-8d4e-15790ffe5602/original.jpg?v=84ffa6cf37a72fcd5173d746b03b42c4"
+    },
+    {
+      "slug": "op-+-5--largest-layout-high-floor",
+      "title": "OP + 5% | Largest Layout | High Floor",
+      "url": "https://savoirproperties.com/project/op-%2B-5--largest-layout-high-floor",
+      "purpose": "sale",
+      "completion": "off_plan",
+      "property_type": "Apartment",
+      "bedrooms": 2,
+      "bedrooms_label": "2 bedrooms",
+      "bathrooms": 3,
+      "price": 4299999,
+      "currency": "AED",
+      "price_label": "AED 4,299,999",
+      "rent_period": null,
+      "location": {
+        "community": "Dubai Marina",
+        "sub_community": "Aeternitas Tower",
+        "city": "Dubai",
+        "label": "Aeternitas Tower, Dubai Marina, Dubai"
+      },
+      "photo": "https://static.shared.propertyfinder.ae/media/images/listing/VQ7C9CMSMJYBRM01WR1S3H3PTW/3863d502-56aa-4433-af35-63d7634cef77/original.jpg?v=8464665468115989a7d4f5010b290401",
+      "map_point": {
+        "lat": 25.07864,
+        "lng": 55.13525,
+        "precision": "area",
+        "radius_m": 1710,
+        "area": "Dubai Marina"
+      },
+      "reference_number": "201970-26501234",
+      "permit_number": "_",
+      "building": null,
+      "size_sqft": 1692,
+      "price_per_sqft_aed": 2541,
+      "amenities": [
+        "BA",
+        "BW",
+        "LB",
+        "SP",
+        "SY"
+      ],
+      "photos": [
+        "https://static.shared.propertyfinder.ae/media/images/listing/VQ7C9CMSMJYBRM01WR1S3H3PTW/3863d502-56aa-4433-af35-63d7634cef77/original.jpg?v=8464665468115989a7d4f5010b290401",
+        "https://static.shared.propertyfinder.ae/media/images/listing/VQ7C9CMSMJYBRM01WR1S3H3PTW/66308648-c669-4942-a202-4787aea4f854/original.jpg?v=9fce5e591918e03f60204fe0aa2fc3da",
+        "https://static.shared.propertyfinder.ae/media/images/listing/VQ7C9CMSMJYBRM01WR1S3H3PTW/f7fea747-e62c-4db1-8c75-98d59367ac6f/original.jpg?v=1a9a80bea3c190f3bb2960180075f4ad",
+        "https://static.shared.propertyfinder.ae/media/images/listing/VQ7C9CMSMJYBRM01WR1S3H3PTW/3b4991d4-6486-4cdd-91f5-9c50030bc83b/original.jpg?v=d9136e1ccc46ca8a791869a67172f1c5",
+        "https://static.shared.propertyfinder.ae/media/images/listing/VQ7C9CMSMJYBRM01WR1S3H3PTW/01933fe5-4952-4ff2-adb0-0794d6f2fd19/original.jpg?v=2f9180db26bffd1d6086cc3519393195",
+        "https://static.shared.propertyfinder.ae/media/images/listing/VQ7C9CMSMJYBRM01WR1S3H3PTW/43f01656-3718-4081-9600-9ffe969e6ece/original.jpg?v=d3a293f26bb6957291f876f5751f1c1d",
+        "https://static.shared.propertyfinder.ae/media/images/listing/VQ7C9CMSMJYBRM01WR1S3H3PTW/6e205a36-ef25-4aea-b973-c7ef76831b52/original.jpg?v=f27d7193a5c309005008c2b96babc546",
+        "https://static.shared.propertyfinder.ae/media/images/listing/VQ7C9CMSMJYBRM01WR1S3H3PTW/e6ddb218-6693-4d26-84d8-29007ac9ce8b/original.jpg?v=e7c3658e275dcb29d4a1a7f0880afe03",
+        "https://static.shared.propertyfinder.ae/media/images/listing/VQ7C9CMSMJYBRM01WR1S3H3PTW/9bc8eef0-73d9-474f-9a22-e8a35282cd4f/original.jpg?v=96ffc459aec6c0dd9f4ef6fe610015db",
+        "https://static.shared.propertyfinder.ae/media/images/listing/VQ7C9CMSMJYBRM01WR1S3H3PTW/2270c11b-ddd8-42ff-a9bb-24e88cfb9f5e/original.jpg?v=0af4a6ea6e44cec9e6945774f804d69a",
+        "https://static.shared.propertyfinder.ae/media/images/listing/VQ7C9CMSMJYBRM01WR1S3H3PTW/8ba67bca-34f8-47b0-bf63-9f6a60d5f566/original.jpg?v=e41f6a9f162c3c1e254bac7df18f0393"
+      ],
+      "floor_plan_url": null,
+      "description": "Savoir Privé Properties proudly presents this 2-bedroom apartment in Aeternitas Tower, Dubai Marina, offered at the original price plus 5%. Positioned on a high floor, this residence features the largest layout, with a BUA of 1,692 sq. ft. and three bathrooms.\n\nThe generous floor plan provides space for comfortable living, dining and entertaining. Two bedrooms and three bathrooms support privacy and everyday convenience, making the apartment appealing to those seeking a spacious Marina home. Its high-floor position and substantial area are key highlights for end users and investors.\n\nDubai Marina brings together waterfront promenades, restaurants, shopping and leisure destinations. Aeternitas Tower offers shared pool and gym facilities, a building lobby and security, with covered parking adding practicality to the residential experience.\n\nProperty Details:\n• 2 Bedrooms\n• 3 Bathrooms\n• BUA: 1,692 sq. ft.\n• Original price plus 5%\n• Largest layout\n• High floor\n• Generous living space\n• Covered parking\n• Shared swimming pool\n• Shared gym\n• Building lobby and security\n• Dubai Marina location\n\nAbout Us:\n\nSavoir Privé Properties (ORN 25900) is a boutique agency based in Emaar Business Park 4, Office 502A, specializing in luxury real estate across local and international markets.\n\nAs members of Leading Real Estate Companies of the World, we provide exclusive access to premium properties and global services.\n\nContact Savoir Properties to find your perfect home.",
+      "agent": {
+        "name": "Armaan Hussein",
+        "email": "armaan@savoirproperties.com",
+        "phone": "+971585295381",
+        "whatsapp_url": "https://wa.me/971585295381"
+      },
+      "updated_at": "2026-11-17 14:11:09",
+      "similar_properties": [
+        {
+          "slug": "unfurnished-szr-views-near-metro-marina",
+          "title": "Unfurnished | SZR Views | Near Metro | Marina",
+          "url": "https://savoirproperties.com/project/unfurnished-szr-views-near-metro-marina",
+          "purpose": "rent",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 1,
+          "bedrooms_label": "1 bedroom",
+          "bathrooms": 2,
+          "price": 84999,
+          "currency": "AED",
+          "price_label": "AED 84,999",
+          "rent_period": null,
+          "location": {
+            "community": "Dubai Marina",
+            "sub_community": "1125",
+            "city": null,
+            "label": "1125, Dubai Marina"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/G5WTX33YWAHNYWHK2F50W1FFF0/1d9bc3b2-af9b-4b90-9b30-0f5b4e0a5239/original.jpg?v=4d412c31f752dec9d97fb23b81cbf0a1",
+          "map_point": {
+            "lat": 25.07864,
+            "lng": 55.13525,
+            "precision": "area",
+            "radius_m": 1710,
+            "area": "Dubai Marina"
+          }
+        },
+        {
+          "slug": "partially-upgraded-spacious-furnished-2-br",
+          "title": "Partially Upgraded | Spacious | Furnished 2 BR",
+          "url": "https://savoirproperties.com/project/partially-upgraded-spacious-furnished-2-br",
+          "purpose": "sale",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 2,
+          "bedrooms_label": "2 bedrooms",
+          "bathrooms": 2,
+          "price": 2150000,
+          "currency": "AED",
+          "price_label": "AED 2,150,000",
+          "rent_period": null,
+          "location": {
+            "community": "Dubai Marina",
+            "sub_community": "1022",
+            "city": null,
+            "label": "1022, Dubai Marina"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/1VDWJYXSJQGY35GQD0RPF5C66W/22589f81-aced-42c5-89f4-2e0990437bd8/original.jpg?v=34c64624cb8bd08a5a86bf813025ce7a",
+          "map_point": {
+            "lat": 25.07864,
+            "lng": 55.13525,
+            "precision": "area",
+            "radius_m": 1710,
+            "area": "Dubai Marina"
+          }
+        },
+        {
+          "slug": "partial-marina-view-large-1-bed-balcony",
+          "title": "Partial Marina View | Large 1 Bed | Balcony",
+          "url": "https://savoirproperties.com/project/partial-marina-view-large-1-bed-balcony",
+          "purpose": "rent",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 1,
+          "bedrooms_label": "1 bedroom",
+          "bathrooms": 2,
+          "price": 104999,
+          "currency": "AED",
+          "price_label": "AED 104,999",
+          "rent_period": null,
+          "location": {
+            "community": "Dubai Marina",
+            "sub_community": "1125",
+            "city": null,
+            "label": "1125, Dubai Marina"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/NJWSK0YKDZPSD9WPNH7BNJ18VM/f9341024-1149-49f0-a735-e80f64ef19b6/original.jpg?v=8bb55d8c4c1ef5a0a90eaf925651127a",
+          "map_point": {
+            "lat": 25.07864,
+            "lng": 55.13525,
+            "precision": "area",
+            "radius_m": 1710,
+            "area": "Dubai Marina"
+          }
+        },
+        {
+          "slug": "high-floor-upgraded-best-deal",
+          "title": "High Floor | Upgraded | Best Deal",
+          "url": "https://savoirproperties.com/project/high-floor-upgraded-best-deal",
+          "purpose": "sale",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 3,
+          "bedrooms_label": "3 bedrooms",
+          "bathrooms": 4,
+          "price": 2650000,
+          "currency": "AED",
+          "price_label": "AED 2,650,000",
+          "rent_period": null,
+          "location": {
+            "community": "Dubai Marina",
+            "sub_community": "1049",
+            "city": null,
+            "label": "1049, Dubai Marina"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/NFW8AAP4SE97C19WEM2GS0RKSR/0ca012d9-e87d-4489-9c52-a4c91e0991c1/original.jpg?v=83f19260fac535e433fcce2bea2f41d4",
+          "map_point": {
+            "lat": 25.07864,
+            "lng": 55.13525,
+            "precision": "area",
+            "radius_m": 1710,
+            "area": "Dubai Marina"
+          }
+        },
+        {
+          "slug": "exclusive-full-marina-view-prime-unit",
+          "title": "Exclusive | Full Marina View | Prime Unit",
+          "url": "https://savoirproperties.com/project/exclusive-full-marina-view-prime-unit",
+          "purpose": "rent",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 2,
+          "bedrooms_label": "2 bedrooms",
+          "bathrooms": 3,
+          "price": 173000,
+          "currency": "AED",
+          "price_label": "AED 173,000",
+          "rent_period": null,
+          "location": {
+            "community": "Dubai Marina",
+            "sub_community": "1125",
+            "city": null,
+            "label": "1125, Dubai Marina"
+          },
+          "photo": null,
+          "map_point": {
+            "lat": 25.07864,
+            "lng": 55.13525,
+            "precision": "area",
+            "radius_m": 1710,
+            "area": "Dubai Marina"
+          }
+        },
+        {
+          "slug": "chiller-free-fully-upgraded-full-marina-view",
+          "title": "Chiller Free | Fully Upgraded | Full Marina View",
+          "url": "https://savoirproperties.com/project/chiller-free-fully-upgraded-full-marina-view",
+          "purpose": "rent",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 2,
+          "bedrooms_label": "2 bedrooms",
+          "bathrooms": 3,
+          "price": 154998,
+          "currency": "AED",
+          "price_label": "AED 154,998",
+          "rent_period": null,
+          "location": {
+            "community": "Dubai Marina",
+            "sub_community": "1124",
+            "city": null,
+            "label": "1124, Dubai Marina"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/7G9433ANJZPQEKMG9YH3GHNS2R/58c5eabe-bc28-44d1-896d-1f2e8be4da94/original.jpg?v=c15b2ca32cc02dab00594f02194617b3",
+          "map_point": {
+            "lat": 25.07864,
+            "lng": 55.13525,
+            "precision": "area",
+            "radius_m": 1710,
+            "area": "Dubai Marina"
+          }
+        }
+      ],
+      "localPhoto": "assets/residence-4.webp"
+    },
+    {
+      "slug": "high-floor-upgraded-best-deal",
+      "title": "High Floor | Upgraded | Best Deal",
+      "url": "https://savoirproperties.com/project/high-floor-upgraded-best-deal",
+      "purpose": "sale",
+      "completion": "ready",
+      "property_type": "Apartment",
+      "bedrooms": 3,
+      "bedrooms_label": "3 bedrooms",
+      "bathrooms": 4,
+      "price": 2650000,
+      "currency": "AED",
+      "price_label": "AED 2,650,000",
+      "rent_period": null,
+      "location": {
+        "community": "Dubai Marina",
+        "sub_community": "Marina Heights",
+        "city": "Dubai",
+        "label": "Marina Heights, Dubai Marina, Dubai"
+      },
+      "photo": "https://static.shared.propertyfinder.ae/media/images/listing/NFW8AAP4SE97C19WEM2GS0RKSR/0ca012d9-e87d-4489-9c52-a4c91e0991c1/original.jpg?v=83f19260fac535e433fcce2bea2f41d4",
+      "map_point": {
+        "lat": 25.07864,
+        "lng": 55.13525,
+        "precision": "area",
+        "radius_m": 1710,
+        "area": "Dubai Marina"
+      },
+      "reference_number": "202832-26501234-1",
+      "permit_number": "_",
+      "building": null,
+      "size_sqft": 1900,
+      "price_per_sqft_aed": 1395,
+      "amenities": [
+        "BA",
+        "BW",
+        "CP",
+        "LB",
+        "SE",
+        "SP",
+        "SY",
+        "VW"
+      ],
+      "photos": [
+        "https://static.shared.propertyfinder.ae/media/images/listing/NFW8AAP4SE97C19WEM2GS0RKSR/0ca012d9-e87d-4489-9c52-a4c91e0991c1/original.jpg?v=83f19260fac535e433fcce2bea2f41d4",
+        "https://static.shared.propertyfinder.ae/media/images/listing/NFW8AAP4SE97C19WEM2GS0RKSR/113e3ba5-ac84-48c5-831d-87f4f8957b23/original.jpg?v=319d7105c2dc42be278dc787e065dd41",
+        "https://static.shared.propertyfinder.ae/media/images/listing/NFW8AAP4SE97C19WEM2GS0RKSR/654cc6a6-80aa-4113-85f6-ced0696408ea/original.jpg?v=cfa1ff09cc84c908970660929239f989",
+        "https://static.shared.propertyfinder.ae/media/images/listing/NFW8AAP4SE97C19WEM2GS0RKSR/99ec98cc-9388-48dd-88ad-a5270d9eb18d/original.jpg?v=2cfc25b5bdd39be343fa2645e7d89c0e",
+        "https://static.shared.propertyfinder.ae/media/images/listing/NFW8AAP4SE97C19WEM2GS0RKSR/91baece1-a7e8-4d7c-90f5-ba5632f84963/original.jpg?v=3afd7f23097b43559dea3c44578dd761",
+        "https://static.shared.propertyfinder.ae/media/images/listing/NFW8AAP4SE97C19WEM2GS0RKSR/1acf9c82-c72a-42f2-a942-add976821b4e/original.jpg?v=7973cfa734b0f570c80278989b1e5b9b",
+        "https://static.shared.propertyfinder.ae/media/images/listing/NFW8AAP4SE97C19WEM2GS0RKSR/4508eaf4-e732-41b8-9ef5-098048bbd64b/original.jpg?v=00d73632923b51b2cc2dc3def9f6f2ef",
+        "https://static.shared.propertyfinder.ae/media/images/listing/NFW8AAP4SE97C19WEM2GS0RKSR/3d944ba7-748a-4ebc-92e2-4f2aad49847a/original.jpg?v=436d1ad5673337dec5d8496711848354",
+        "https://static.shared.propertyfinder.ae/media/images/listing/NFW8AAP4SE97C19WEM2GS0RKSR/0fe0fd72-89f4-4139-aa74-331a7cb2825c/original.jpg?v=a0de70170cf8724c0d389ec83b008ab2"
+      ],
+      "floor_plan_url": null,
+      "description": "Savoir Privé Properties proudly presents this upgraded apartment for sale in Marina Heights, Dubai Marina, offering a high-floor position, distinctive arched doorways and engineered wood flooring.\n\nVacant and ready to move in, this home features an open-plan living and dining area with a fitted media wall and integrated storage. Built-in wardrobes and elegant finishes combine everyday practicality with a distinctive interior style.\n\nEnjoy Dubai Marina living with Marina Walk, restaurants and retail nearby, plus access to Dubai Metro and Sheikh Zayed Road. Shared leisure facilities and concierge services complete this appealing home.\n\nProperty Details:\n• High floor\n• Upgraded interiors\n• Vacant and ready to move in\n• Generous layout\n• Elegant arched doorways\n• Engineered wood flooring\n• Fitted media wall with storage\n• Open-plan living and dining\n• Built-in wardrobes\n• Covered parking\n\nCommunity Highlights:\n• Swimming pool and fully equipped gym\n• 24-hour security and concierge\n• Close to Marina Walk\n• Restaurants and retail nearby\n• Metro and Sheikh Zayed Road access\n\nAbout Us:\nSavoir Privé Properties (ORN 25900) is a boutique agency based in Emaar Business Park 4, Office 502A, specializing in luxury real estate across local and international markets.\n\nAs members of Leading Real Estate Companies of the World, we provide exclusive access to premium properties and global services.\n\nContact Savoir Properties to find your perfect home.",
+      "agent": {
+        "name": "Armaan Hussein",
+        "email": "armaan@savoirproperties.com",
+        "phone": "+971585295381",
+        "whatsapp_url": "https://wa.me/971585295381"
+      },
+      "updated_at": "2026-11-17 14:11:09",
+      "similar_properties": [
+        {
+          "slug": "unfurnished-szr-views-near-metro-marina",
+          "title": "Unfurnished | SZR Views | Near Metro | Marina",
+          "url": "https://savoirproperties.com/project/unfurnished-szr-views-near-metro-marina",
+          "purpose": "rent",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 1,
+          "bedrooms_label": "1 bedroom",
+          "bathrooms": 2,
+          "price": 84999,
+          "currency": "AED",
+          "price_label": "AED 84,999",
+          "rent_period": null,
+          "location": {
+            "community": "Dubai Marina",
+            "sub_community": "1125",
+            "city": null,
+            "label": "1125, Dubai Marina"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/G5WTX33YWAHNYWHK2F50W1FFF0/1d9bc3b2-af9b-4b90-9b30-0f5b4e0a5239/original.jpg?v=4d412c31f752dec9d97fb23b81cbf0a1",
+          "map_point": {
+            "lat": 25.07864,
+            "lng": 55.13525,
+            "precision": "area",
+            "radius_m": 1710,
+            "area": "Dubai Marina"
+          }
+        },
+        {
+          "slug": "partially-upgraded-spacious-furnished-2-br",
+          "title": "Partially Upgraded | Spacious | Furnished 2 BR",
+          "url": "https://savoirproperties.com/project/partially-upgraded-spacious-furnished-2-br",
+          "purpose": "sale",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 2,
+          "bedrooms_label": "2 bedrooms",
+          "bathrooms": 2,
+          "price": 2150000,
+          "currency": "AED",
+          "price_label": "AED 2,150,000",
+          "rent_period": null,
+          "location": {
+            "community": "Dubai Marina",
+            "sub_community": "1022",
+            "city": null,
+            "label": "1022, Dubai Marina"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/1VDWJYXSJQGY35GQD0RPF5C66W/22589f81-aced-42c5-89f4-2e0990437bd8/original.jpg?v=34c64624cb8bd08a5a86bf813025ce7a",
+          "map_point": {
+            "lat": 25.07864,
+            "lng": 55.13525,
+            "precision": "area",
+            "radius_m": 1710,
+            "area": "Dubai Marina"
+          }
+        },
+        {
+          "slug": "op-+-5--largest-layout-high-floor",
+          "title": "OP + 5% | Largest Layout | High Floor",
+          "url": "https://savoirproperties.com/project/op-%2B-5--largest-layout-high-floor",
+          "purpose": "sale",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 2,
+          "bedrooms_label": "2 bedrooms",
+          "bathrooms": 3,
+          "price": 4299999,
+          "currency": "AED",
+          "price_label": "AED 4,299,999",
+          "rent_period": null,
+          "location": {
+            "community": "Dubai Marina",
+            "sub_community": "2531",
+            "city": null,
+            "label": "2531, Dubai Marina"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/VQ7C9CMSMJYBRM01WR1S3H3PTW/3863d502-56aa-4433-af35-63d7634cef77/original.jpg?v=8464665468115989a7d4f5010b290401",
+          "map_point": {
+            "lat": 25.07864,
+            "lng": 55.13525,
+            "precision": "area",
+            "radius_m": 1710,
+            "area": "Dubai Marina"
+          }
+        },
+        {
+          "slug": "partial-marina-view-large-1-bed-balcony",
+          "title": "Partial Marina View | Large 1 Bed | Balcony",
+          "url": "https://savoirproperties.com/project/partial-marina-view-large-1-bed-balcony",
+          "purpose": "rent",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 1,
+          "bedrooms_label": "1 bedroom",
+          "bathrooms": 2,
+          "price": 104999,
+          "currency": "AED",
+          "price_label": "AED 104,999",
+          "rent_period": null,
+          "location": {
+            "community": "Dubai Marina",
+            "sub_community": "1125",
+            "city": null,
+            "label": "1125, Dubai Marina"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/NJWSK0YKDZPSD9WPNH7BNJ18VM/f9341024-1149-49f0-a735-e80f64ef19b6/original.jpg?v=8bb55d8c4c1ef5a0a90eaf925651127a",
+          "map_point": {
+            "lat": 25.07864,
+            "lng": 55.13525,
+            "precision": "area",
+            "radius_m": 1710,
+            "area": "Dubai Marina"
+          }
+        },
+        {
+          "slug": "exclusive-full-marina-view-prime-unit",
+          "title": "Exclusive | Full Marina View | Prime Unit",
+          "url": "https://savoirproperties.com/project/exclusive-full-marina-view-prime-unit",
+          "purpose": "rent",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 2,
+          "bedrooms_label": "2 bedrooms",
+          "bathrooms": 3,
+          "price": 173000,
+          "currency": "AED",
+          "price_label": "AED 173,000",
+          "rent_period": null,
+          "location": {
+            "community": "Dubai Marina",
+            "sub_community": "1125",
+            "city": null,
+            "label": "1125, Dubai Marina"
+          },
+          "photo": null,
+          "map_point": {
+            "lat": 25.07864,
+            "lng": 55.13525,
+            "precision": "area",
+            "radius_m": 1710,
+            "area": "Dubai Marina"
+          }
+        },
+        {
+          "slug": "chiller-free-fully-upgraded-full-marina-view",
+          "title": "Chiller Free | Fully Upgraded | Full Marina View",
+          "url": "https://savoirproperties.com/project/chiller-free-fully-upgraded-full-marina-view",
+          "purpose": "rent",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 2,
+          "bedrooms_label": "2 bedrooms",
+          "bathrooms": 3,
+          "price": 154998,
+          "currency": "AED",
+          "price_label": "AED 154,998",
+          "rent_period": null,
+          "location": {
+            "community": "Dubai Marina",
+            "sub_community": "1124",
+            "city": null,
+            "label": "1124, Dubai Marina"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/7G9433ANJZPQEKMG9YH3GHNS2R/58c5eabe-bc28-44d1-896d-1f2e8be4da94/original.jpg?v=c15b2ca32cc02dab00594f02194617b3",
+          "map_point": {
+            "lat": 25.07864,
+            "lng": 55.13525,
+            "precision": "area",
+            "radius_m": 1710,
+            "area": "Dubai Marina"
+          }
+        }
+      ],
+      "localPhoto": "assets/residence-5.webp"
+    },
+    {
+      "slug": "full-marina-view-fully-renovated-furnished",
+      "title": "FULL MARINA VIEW | FULLY RENOVATED | FURNISHED",
+      "url": "https://savoirproperties.com/project/full-marina-view-fully-renovated-furnished",
+      "purpose": "sale",
+      "completion": "ready",
+      "property_type": "Apartment",
+      "bedrooms": 4,
+      "bedrooms_label": "4 bedrooms",
+      "bathrooms": 5,
+      "price": 6199999,
+      "currency": "AED",
+      "price_label": "AED 6,199,999",
+      "rent_period": null,
+      "location": {
+        "community": "Jumeirah Beach Residence",
+        "sub_community": "Murjan",
+        "city": "Dubai",
+        "label": "Murjan, Jumeirah Beach Residence, Dubai"
+      },
+      "photo": "https://static.shared.propertyfinder.ae/media/images/listing/K9D20WS5VZC8G5G6RK88KVZJXR/7371d3fd-8720-4468-a0de-c39259337a18/original.jpg?v=21acf3efce49bfb444819dce242ab4ef",
+      "map_point": {
+        "lat": 25.0778,
+        "lng": 55.13518,
+        "precision": "area",
+        "radius_m": 661,
+        "area": "Jumeirah Beach Residence"
+      },
+      "reference_number": "213584-26501234",
+      "permit_number": "_",
+      "building": null,
+      "size_sqft": 2912,
+      "price_per_sqft_aed": 2129,
+      "amenities": [
+        "BA",
+        "BK",
+        "BW",
+        "CP",
+        "CS",
+        "LB",
+        "SP",
+        "SY",
+        "VW"
+      ],
+      "photos": [
+        "https://static.shared.propertyfinder.ae/media/images/listing/K9D20WS5VZC8G5G6RK88KVZJXR/7371d3fd-8720-4468-a0de-c39259337a18/original.jpg?v=21acf3efce49bfb444819dce242ab4ef",
+        "https://static.shared.propertyfinder.ae/media/images/listing/K9D20WS5VZC8G5G6RK88KVZJXR/ce18d298-f10c-478d-bc25-28d8419f833f/original.jpg?v=6a3d64977f220d9eacab8cbe245d4525",
+        "https://static.shared.propertyfinder.ae/media/images/listing/K9D20WS5VZC8G5G6RK88KVZJXR/eb385dd0-925b-43c0-a710-ca56d98b01cb/original.jpg?v=80be2dfe23f449922362c3ace5ebe7e2",
+        "https://static.shared.propertyfinder.ae/media/images/listing/K9D20WS5VZC8G5G6RK88KVZJXR/20d54b79-67f7-4437-9802-cb929ccd2238/original.jpg?v=0c99f2de7f3f83e2e4f8adc5b07af98c",
+        "https://static.shared.propertyfinder.ae/media/images/listing/K9D20WS5VZC8G5G6RK88KVZJXR/128e51fe-d739-40f3-8685-65b471c2b962/original.jpg?v=675ccdb4166e4d8705ac92fd019fa630",
+        "https://static.shared.propertyfinder.ae/media/images/listing/K9D20WS5VZC8G5G6RK88KVZJXR/cf1cb1e1-b8f4-4a6a-a8e7-f63e852ad5de/original.jpg?v=94eb69264b32414820ec9ce3bd035c69",
+        "https://static.shared.propertyfinder.ae/media/images/listing/K9D20WS5VZC8G5G6RK88KVZJXR/072df892-4d21-4e0f-84ef-f1ca0f95252a/original.jpg?v=8d03ad3ed036065f7969fa046ec0d5b4",
+        "https://static.shared.propertyfinder.ae/media/images/listing/K9D20WS5VZC8G5G6RK88KVZJXR/63bd2aa7-e7d7-4ea7-bb3c-50953a2319e1/original.jpg?v=b586803cd6ec1c73e5ded80f7c3e3704",
+        "https://static.shared.propertyfinder.ae/media/images/listing/K9D20WS5VZC8G5G6RK88KVZJXR/5803bc58-5755-4661-8068-2c292246d200/original.jpg?v=7a56dfa86392d714ee2cbac7410a2203",
+        "https://static.shared.propertyfinder.ae/media/images/listing/K9D20WS5VZC8G5G6RK88KVZJXR/72122bea-2854-4457-bcfe-a2d72f7a074b/original.jpg?v=ce5b351b34690e3fc910622f1648475d",
+        "https://static.shared.propertyfinder.ae/media/images/listing/K9D20WS5VZC8G5G6RK88KVZJXR/4ab72d49-4325-4aed-aa05-b3bf361df80b/original.jpg?v=801b2c77c59c9a1d34550f4d8615bf59",
+        "https://static.shared.propertyfinder.ae/media/images/listing/K9D20WS5VZC8G5G6RK88KVZJXR/15745548-d3ee-4d64-a47b-d7eb6bc90f57/original.jpg?v=df9b36319b3365cd33a56822079b9b99"
+      ],
+      "floor_plan_url": null,
+      "description": "Savoir Privé Properties proudly presents this fully renovated and furnished 4-bedroom apartment for sale in Murjan 5, Jumeirah Beach Residence, offering spectacular full marina views and an exceptional opportunity to own a premium home in JBR.\n\nDesigned for sophisticated waterfront living, the residence features four generously sized bedrooms, five bathrooms, stylish furnishings, and beautifully upgraded interiors. The full marina view creates an impressive backdrop, while the spacious layout makes this an attractive choice for end users or investors seeking a turnkey property in a prime Dubai location.\n\nProperty Details:\n• 4 Bedrooms\n• 5 Bathrooms\n• For sale\n• Full marina view\n• Fully renovated\n• Fully furnished\n• Spacious layout\n• Upgraded interiors\n• Murjan 5, JBR\n• Investment potential\n\nCommunity Highlights:\n• Swimming pool\n• Fully equipped gym\n• 24-hour security\n• Close to JBR Beach\n• Near The Walk at JBR\n• Dubai Marina nearby\n• Retail and dining options\n• Excellent connectivity\n\nAbout Us:\n\nSavoir Privé Properties (ORN 25900) is a boutique agency based in Emaar Business Park 4, Office 502A, specializing in luxury real estate across local and international markets.\n\nAs members of Leading Real Estate Companies of the World, we provide exclusive access to premium properties and global services.\n\nContact Savoir Properties to find your perfect home.",
+      "agent": {
+        "name": "Armaan Hussein",
+        "email": "armaan@savoirproperties.com",
+        "phone": "+971585295381",
+        "whatsapp_url": "https://wa.me/971585295381"
+      },
+      "updated_at": "2026-11-17 14:11:09",
+      "similar_properties": [
+        {
+          "slug": "full-sea-view-private-beach-unfurnished",
+          "title": "Full Sea View | Private Beach | Unfurnished",
+          "url": "https://savoirproperties.com/project/full-sea-view-private-beach-unfurnished",
+          "purpose": "rent",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 2,
+          "bedrooms_label": "2 bedrooms",
+          "bathrooms": 3,
+          "price": 179999,
+          "currency": "AED",
+          "price_label": "AED 179,999",
+          "rent_period": null,
+          "location": {
+            "community": "Jumeirah Beach Residence",
+            "sub_community": "2612",
+            "city": null,
+            "label": "2612, Jumeirah Beach Residence"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/Z97DQWR733W51RNAEH8DY9BV20/2c2d0661-1bf5-4c7c-8aba-747736be16a6/original.jpg?v=73beefceffe2c726887eb4468e20f609",
+          "map_point": {
+            "lat": 25.0778,
+            "lng": 55.13518,
+            "precision": "area",
+            "radius_m": 661,
+            "area": "Jumeirah Beach Residence"
+          }
+        },
+        {
+          "slug": "full-sea-view-private-beach-spacious-2-br",
+          "title": "Full Sea View | Private Beach | Spacious 2 BR",
+          "url": "https://savoirproperties.com/project/full-sea-view-private-beach-spacious-2-br",
+          "purpose": "rent",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 2,
+          "bedrooms_label": "2 bedrooms",
+          "bathrooms": 3,
+          "price": 279000,
+          "currency": "AED",
+          "price_label": "AED 279,000",
+          "rent_period": null,
+          "location": {
+            "community": "Jumeirah Beach Residence",
+            "sub_community": "1494",
+            "city": null,
+            "label": "1494, Jumeirah Beach Residence"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/4M8APW8KS7TV3PKB2HWN6GZ08W/b8ff8726-ad23-46a4-9d8f-c5e9993e6bfa/original.jpg?v=534a3ecb4bb4b7be315c157623c1c393",
+          "map_point": {
+            "lat": 25.0778,
+            "lng": 55.13518,
+            "precision": "area",
+            "radius_m": 661,
+            "area": "Jumeirah Beach Residence"
+          }
+        },
+        {
+          "slug": "marina-view-high-floor-option-for-bills-inc",
+          "title": "Marina View | High Floor | Option for Bills Inc",
+          "url": "https://savoirproperties.com/project/marina-view-high-floor-option-for-bills-inc",
+          "purpose": "rent",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 1,
+          "bedrooms_label": "1 bedroom",
+          "bathrooms": 2,
+          "price": 159998,
+          "currency": "AED",
+          "price_label": "AED 159,998",
+          "rent_period": null,
+          "location": {
+            "community": "Jumeirah Beach Residence",
+            "sub_community": "1495",
+            "city": null,
+            "label": "1495, Jumeirah Beach Residence"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/ZE3FQJ4YKKY6QBK1VSW612K8Y8/91d182a8-102b-4c9e-af9b-906b775a8e59/original.jpg?v=6cd90635aaf9044f885365f5c62a9049",
+          "map_point": {
+            "lat": 25.0778,
+            "lng": 55.13518,
+            "precision": "area",
+            "radius_m": 661,
+            "area": "Jumeirah Beach Residence"
+          }
+        },
+        {
+          "slug": "full-sea-view-large-layout-vacant",
+          "title": "Full Sea View | Large Layout | Vacant",
+          "url": "https://savoirproperties.com/project/full-sea-view-large-layout-vacant",
+          "purpose": "sale",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 2,
+          "bedrooms_label": "2 bedrooms",
+          "bathrooms": 2,
+          "price": 2799999,
+          "currency": "AED",
+          "price_label": "AED 2,799,999",
+          "rent_period": null,
+          "location": {
+            "community": "Jumeirah Beach Residence",
+            "sub_community": "1498",
+            "city": null,
+            "label": "1498, Jumeirah Beach Residence"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/VM9XP5941FRECRHH67E5SZ3GM0/7ef9035c-fee6-49e3-b211-2a16f5776bc3/original.jpg?v=0b8e0992c46b2437fb4b169bcf3ac183",
+          "map_point": {
+            "lat": 25.0778,
+            "lng": 55.13518,
+            "precision": "area",
+            "radius_m": 661,
+            "area": "Jumeirah Beach Residence"
+          }
+        },
+        {
+          "slug": "2-+maid's-partial-sea-view-private-beach",
+          "title": "2 +Maid's | Partial Sea View | Private Beach",
+          "url": "https://savoirproperties.com/project/2-%2Bmaid's-partial-sea-view-private-beach",
+          "purpose": "rent",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 2,
+          "bedrooms_label": "2 bedrooms",
+          "bathrooms": 3,
+          "price": 190000,
+          "currency": "AED",
+          "price_label": "AED 190,000",
+          "rent_period": null,
+          "location": {
+            "community": "Jumeirah Beach Residence",
+            "sub_community": "2612",
+            "city": null,
+            "label": "2612, Jumeirah Beach Residence"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/HSKWY6EN9H17X6F04TCS3D7S6M/b15e98a4-a4fd-4042-837c-07974e75bb1c/original.jpg?v=cad90a3781fa3d4121331581bc82275e",
+          "map_point": {
+            "lat": 25.0778,
+            "lng": 55.13518,
+            "precision": "area",
+            "radius_m": 661,
+            "area": "Jumeirah Beach Residence"
+          }
+        },
+        {
+          "slug": "exclusive-upgraded-&-furnished-high-floor-2",
+          "title": "Exclusive | Upgraded & Furnished | High Floor",
+          "url": "https://savoirproperties.com/project/exclusive-upgraded-%26-furnished-high-floor-2",
+          "purpose": "sale",
+          "completion": null,
+          "property_type": null,
+          "bedrooms": 2,
+          "bedrooms_label": "2 bedrooms",
+          "bathrooms": 3,
+          "price": 2650000,
+          "currency": "AED",
+          "price_label": "AED 2,650,000",
+          "rent_period": null,
+          "location": {
+            "community": "Jumeirah Beach Residence",
+            "sub_community": "1500",
+            "city": null,
+            "label": "1500, Jumeirah Beach Residence"
+          },
+          "photo": "https://static.shared.propertyfinder.ae/media/images/listing/8SCWTD854W2913PHXS6E3A4HZ0/4ba90ffc-54a2-4d3a-9614-b69f5be781a1/original.jpg?v=b9a5fa4ac61a2dcc05c0675dadb3d713",
+          "map_point": {
+            "lat": 25.0778,
+            "lng": 55.13518,
+            "precision": "area",
+            "radius_m": 661,
+            "area": "Jumeirah Beach Residence"
+          }
+        }
+      ],
+      "localPhoto": "assets/residence-6.webp"
+    }
+  ]
+}

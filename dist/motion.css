@@ -1,0 +1,9 @@
+/* Keep high-frequency updates on composited transforms. */
+.progress i{width:100%;transform:scaleX(0);transform-origin:left center;will-change:transform}
+.route-line i{left:0;will-change:transform}
+.chapter{contain:layout style;will-change:opacity,translate}
+.grain{display:none}
+html.reduced-motion .journey{height:100svh}
+html.reduced-motion .chapter-nav,html.reduced-motion .motion,html.reduced-motion .progress{display:none}
+html.reduced-motion .chapter:not(.hero){display:none}
+@media(prefers-reduced-motion:reduce){.journey{height:100svh}.chapter-nav,.motion,.progress{display:none}.chapter:not(.hero){display:none}}

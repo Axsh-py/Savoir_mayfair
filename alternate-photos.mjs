@@ -1,0 +1,2 @@
+import {readFile,writeFile} from 'node:fs/promises';
+const photos=JSON.parse(await readFile('alternate-photos.json','utf8'));await Promise.all(photos.map(async photo=>{const response=await fetch(photo.url,{signal:AbortSignal.timeout(15000)});if(!response.ok)throw Error(String(response.status));await writeFile(`dist/assets/originals/alternate-${photo.i}.jpg`,Buffer.from(await response.arrayBuffer()));}));

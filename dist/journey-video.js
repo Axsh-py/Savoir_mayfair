@@ -1,0 +1,23 @@
+'use strict';
+(() => {
+  const track=document.querySelector('#scene-scroll'),stage=track.querySelector('.scene-sticky'),video=document.querySelector('#scene-video'),world=track.querySelector('.scene-world'),stories=[...track.querySelectorAll('.scene-story')];
+  const reduced=matchMedia('(prefers-reduced-motion: reduce)'),mobile=matchMedia('(max-width:760px)'),label=document.querySelector('#scene-city'),dot=track.querySelector('.scene-route-line i'),bar=track.querySelector('.scene-progress i'),status=document.querySelector('#scene-load-status');
+  const FPS=24;let active=false,near=false,visible=false,raf=0,last=0,target=0,current=0,top=0,span=1,routeWidth=114,ready=false,sourceLoaded=false,desiredTime=0,lastRequested=-1,lastVideoUpdate=0,resizeTimer;
+  video.muted=true;video.defaultMuted=true;
+  function request(){if(!raf&&visible&&!document.hidden)raf=requestAnimationFrame(render);}
+  function size(){top=track.getBoundingClientRect().top+scrollY;span=Math.max(1,track.offsetHeight-stage.clientHeight);routeWidth=dot.parentElement.clientWidth-6;update();}
+  function update(){target=active?Math.max(0,Math.min(1,(scrollY-top)/span)):0;request();}
+  window.updateJourney=update;
+  function seek(){if(!ready||video.seeking||!active||mobile.matches||!visible||document.hidden)return;const max=Math.max(0,video.duration-1/FPS),wanted=Math.min(max,Math.max(0,Math.round(desiredTime*FPS)/FPS));if(Math.abs(wanted-lastRequested)<.5/FPS)return;lastRequested=wanted;try{video.currentTime=wanted;}catch{lastRequested=-1;}}
+  function compose(){const p=active?current:0,compact=mobile.matches;world.style.transform=active?`translate3d(0,${-p*8}px,${(compact?-45:-150)+p*(compact?85:230)}px) rotateY(${(compact?-5:-10)*(1-p)}deg) rotateX(${(compact?2:3)*(1-p)}deg)`:'none';
+    const chapter=compact?0:p<.34?0:p<.68?1:2;stories.forEach((story,index)=>{let opacity;if(compact||!active)opacity=index===0?1:0;else if(index===0)opacity=Math.min(1,Math.max(0,(.34-p)/.07));else if(index===1)opacity=Math.max(0,Math.min(1,(p-.34)/.07,(.68-p)/.07));else opacity=Math.min(1,Math.max(0,(p-.68)/.07));const rounded=Math.round(opacity*1000)/1000;if(story.dataset.opacity!==String(rounded)){story.dataset.opacity=String(rounded);story.style.opacity=rounded;story.style.visibility=rounded>.01?'visible':'hidden';story.style.transform=active?`translate3d(${(index-chapter)*12}px,${(1-opacity)*14}px,0)`:'none';}});
+    const city=!compact&&p>.46?'LONDON':'DUBAI';if(label.textContent!==city)label.textContent=city;dot.style.transform=`translate3d(${p*routeWidth}px,0,0)`;bar.style.transform=`scaleX(${p})`;
+  }
+  function render(now){raf=0;if(!visible||document.hidden)return;const dt=last?Math.min(64,now-last):16.7;last=now;const diff=target-current;current=!active||Math.abs(diff)<.00035?target:current+diff*(1-Math.exp(-dt/115));compose();if(ready){desiredTime=current*Math.max(0,video.duration-1/FPS);if(now-lastVideoUpdate>=1000/30||Math.abs(target-current)<.00035){lastVideoUpdate=now;seek();}}if(active&&Math.abs(target-current)>=.00035)request();else last=0;}
+  function load(){if(sourceLoaded||!active||mobile.matches)return;sourceLoaded=true;video.preload='auto';video.src='assets/journey-hd.mp4';video.load();}
+  video.addEventListener('loadeddata',()=>{ready=true;video.classList.add('ready');status.textContent='';desiredTime=current*Math.max(0,video.duration-1/FPS);lastRequested=-1;seek();request();});video.addEventListener('seeked',()=>{video.pause();seek();});video.addEventListener('error',()=>{ready=false;video.classList.remove('ready');status.textContent='The still preview is available while the video cannot be loaded.';});
+  function preferences(){active=!reduced.matches;document.documentElement.classList.toggle('journey-enhanced',active);document.documentElement.classList.toggle('journey-static',!active);if(!active){current=0;target=0;video.pause();}size();if(near)load();}
+  const nearObserver=new IntersectionObserver(entries=>{near=entries[0].isIntersecting;if(near)load();},{rootMargin:'85% 0px'});nearObserver.observe(track);
+  const observer=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;if(visible){update();seek();}else{cancelAnimationFrame(raf);raf=0;last=0;video.pause();}},{rootMargin:'30px 0px'});observer.observe(track);
+  addEventListener('resize',()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(size,140);});reduced.addEventListener('change',preferences);mobile.addEventListener('change',preferences);document.addEventListener('visibilitychange',()=>{if(document.hidden){cancelAnimationFrame(raf);raf=0;last=0;video.pause();}else{update();seek();}});document.fonts?.ready.then(size);preferences();
+})();

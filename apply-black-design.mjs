@@ -1,0 +1,18 @@
+import {readFile,writeFile} from 'node:fs/promises';
+let html=await readFile('page.html','utf8');
+if(!html.includes('href="black.css"'))html=html.replace('<script src="config.js"','<link rel="stylesheet" href="black.css"><script src="config.js"');
+if(!html.includes('src="journey.js"'))html=html.replace('<script src="editorial.js" defer></script>','<script src="editorial.js" defer></script><script src="journey.js" defer></script>');
+html=html.replace('content="#163A33"','content="#080808"').replaceAll('src="assets/logo-dark.webp"','src="assets/logo.svg"').replaceAll('width="184" height="64"','width="184" height="57"');
+html=html.replace('<a href="#partnership" class="explore-link">Explore the connection','<a href="#journey" class="explore-link">Scroll into our world');
+if(!html.includes('__JOURNEY__'))html=html.replace('<section class="partnership','__JOURNEY__\n<section class="partnership');
+html=html.replace(/<section class="motion-section[\s\S]*?<\/section>\s*/, '');
+await writeFile('page.html',html);
+let js=await readFile('dist/editorial.js','utf8');
+const index=js.indexOf('// The image sequence is opt-in.');if(index!==-1)js=js.slice(0,index);
+js=js.replace('if(motion.open)updateMotionTarget();','window.updateJourney?.();');
+await writeFile('dist/editorial.js',js);
+let css=await readFile('dist/black.css','utf8');
+const colors={'#090b0a':'#080808','#101310':'#101010','#151c13':'#131313','#131b10':'#111111','#151c12':'#141414','#222c1a':'#1c1b18','#10190c':'#101010','#171e14':'#181818','#1c2615':'#1b1b1b','#0c1409':'#0c0c0c','#151e11':'#161616','#a3aaa0':'#aaa7a0','#2b302a':'#2c2b28','#3c472d':'#3c3930','#39472b':'#302d26'};
+for(const [from,to]of Object.entries(colors))css=css.replaceAll(from,to);
+await writeFile('dist/black.css',css);
+console.log('Black theme and integrated perspective journey applied.');

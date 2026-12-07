@@ -1,0 +1,15 @@
+# Dependencies and build tools
+node_modules/
+.npm-cache/
+.asset-tools/
+
+# IDE and editor
+.openai/
+.vscode/
+
+# Reference packaging
+.reference-package/
+
+# OS files
+Thumbs.db
+.DS_Store
