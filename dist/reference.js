@@ -140,12 +140,31 @@
   // A reviewable enquiry handoff: no fake delivery or appointment confirmation.
   const emailOk=v=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
   const setErr=(input,msg)=>{const err=document.getElementById(input.id+'-err');input.setAttribute('aria-invalid',msg?'true':'false');if(err){err.textContent=msg||'';input.setAttribute('aria-describedby',err.id);}return !msg;};
-  const dialog=$('#enquiry-review'),summary=$('#enquiry-summary'),draft=$('#enquiry-whatsapp');let enquiry='';
-  function review(data){const report=data.type==='report';enquiry=report?`Hello Savoir, I would like to request the available Dubai market report.\n\nEmail: ${data.email}`:`Hello Savoir, I would like to discuss a private consultation.\n\nName: ${data.name}\nEmail: ${data.email}\nPhone: ${data.cc||''} ${data.phone}\nPreferred meeting: ${data.meet}\nBudget: ${data.budget||'To discuss'}\n\n${data.message||''}\n\nI understand that London meetings require two weeks' notice and are subject to confirmation.`;summary.textContent=enquiry;draft.href='https://wa.me/'+CONFIG.whatsapp.replace(/\D/g,'')+'?text='+encodeURIComponent(enquiry);$('#review-status').textContent='Your enquiry has not been sent. Press Send in WhatsApp to share it.';dialog.showModal();document.body.classList.add('is-locked');lenis&&lenis.stop();}
-  $('#report-form').addEventListener('submit',event=>{event.preventDefault();const input=$('#r-email');if(!setErr(input,emailOk(input.value.trim())?'':'Enter an email like name@example.com'))return input.focus();$('#r-status').textContent='Request prepared for review. It has not been sent.';review({type:'report',email:input.value.trim()});});
-  $('#consult-form').addEventListener('submit',event=>{event.preventDefault();const form=event.target;if($('#c-web').value)return;const name=$('#c-name'),email=$('#c-email'),phone=$('#c-phone'),consent=$('#c-ok');const checks=[setErr(name,name.value.trim().length>1?'':'Enter your full name'),setErr(email,emailOk(email.value.trim())?'':'Enter an email like name@example.com'),setErr(phone,phone.value.replace(/\D/g,'').length>=6?'':'Enter your phone number'),setErr(consent,consent.checked?'':'Please agree to share your enquiry')];const invalid=[name,email,phone,consent][checks.indexOf(false)];if(invalid)return invalid.focus();$('#c-status').textContent='Enquiry prepared for review. No meeting has been booked.';review({type:'consultation',...Object.fromEntries(new FormData(form))});});
-  $('#close-review').addEventListener('click',()=>dialog.close());dialog.addEventListener('close',()=>{document.body.classList.remove('is-locked');lenis&&lenis.start();});dialog.addEventListener('click',event=>{if(event.target!==dialog)return;const rect=dialog.getBoundingClientRect();if(event.clientX<rect.left||event.clientX>rect.right||event.clientY<rect.top||event.clientY>rect.bottom)dialog.close();});
-  $('#copy-enquiry').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(enquiry);$('#review-status').textContent='Copied. Your enquiry has not been sent.';}catch{const range=document.createRange();range.selectNodeContents(summary);getSelection().removeAllRanges();getSelection().addRange(range);$('#review-status').textContent='Select and copy the enquiry above. It has not been sent.';}});
+
+  function sendEnquiryEmail(data){
+    const body=new FormData();
+    body.append('_subject','New Enquiry — Savoir × Mayfair');
+    body.append('_template','table');
+    body.append('_captcha','false');
+    if(data.name)body.append('Name',data.name);
+    if(data.email)body.append('Email',data.email);
+    if(data.phone)body.append('Phone',(data.cc||'')+' '+data.phone);
+    if(data.meet)body.append('Preferred Meeting',data.meet);
+    if(data.budget)body.append('Budget',data.budget);
+    if(data.message)body.append('Message',data.message);
+    body.append('Type',data.type==='report'?'Market Report Request':'Consultation');
+    return fetch('https://formsubmit.co/ajax/marketing@savoirproperties.com',{method:'POST',body});
+  }
+
+  function showToast(msg){
+    let t=document.getElementById('savoir-toast');
+    if(!t){t=document.createElement('div');t.id='savoir-toast';t.style.cssText='position:fixed;bottom:40px;left:50%;transform:translateX(-50%) translateY(20px);background:#0f1a12;color:#e0c88a;border:1px solid #c4a16366;padding:18px 32px;border-radius:8px;font:400 14px/1.5 var(--sans);z-index:10000;opacity:0;transition:opacity .4s,transform .4s;pointer-events:none;text-align:center;max-width:90vw;box-shadow:0 8px 30px rgba(0,0,0,.5)';document.body.appendChild(t);}
+    t.textContent=msg;t.style.opacity='1';t.style.transform='translateX(-50%) translateY(0)';
+    clearTimeout(t._tid);t._tid=setTimeout(()=>{t.style.opacity='0';t.style.transform='translateX(-50%) translateY(20px)';},4000);
+  }
+
+  $('#report-form').addEventListener('submit',event=>{event.preventDefault();const input=$('#r-email');if(!setErr(input,emailOk(input.value.trim())?'':'Enter an email like name@example.com'))return input.focus();sendEnquiryEmail({type:'report',email:input.value.trim()});event.target.reset();showToast('Thank you! Your report request has been sent.');});
+  $('#consult-form').addEventListener('submit',event=>{event.preventDefault();const form=event.target;if($('#c-web').value)return;const name=$('#c-name'),email=$('#c-email'),phone=$('#c-phone'),consent=$('#c-ok');const checks=[setErr(name,name.value.trim().length>1?'':'Enter your full name'),setErr(email,emailOk(email.value.trim())?'':'Enter an email like name@example.com'),setErr(phone,phone.value.replace(/\D/g,'').length>=6?'':'Enter your phone number'),setErr(consent,consent.checked?'':'Please agree to share your enquiry')];const invalid=[name,email,phone,consent][checks.indexOf(false)];if(invalid)return invalid.focus();sendEnquiryEmail({type:'consultation',...Object.fromEntries(new FormData(form))});form.reset();showToast('Thank you! Our team will contact you shortly.');});
 
   /* ---------- consultation popup ---------- */
   const popup=$('#consult-popup'),popupForm=$('#popup-form');
@@ -162,7 +181,7 @@
     const checks=[setErr(name,name.value.trim().length>1?'':'Enter your full name'),setErr(email,emailOk(email.value.trim())?'':'Enter an email like name@example.com'),setErr(phone,phone.value.replace(/\D/g,'').length>=6?'':'Enter your phone number'),setErr(consent,consent.checked?'':'Please agree to share your enquiry')];
     const invalid=[name,email,phone,consent][checks.indexOf(false)];if(invalid)return invalid.focus();
     const data=Object.fromEntries(new FormData(popupForm));
-    popup.close();review({type:'consultation',...data});
+    sendEnquiryEmail({type:'consultation',...data});popupForm.reset();popup.close();showToast('Thank you! Our team will contact you shortly.');
   });
 
   /* ---------- preloader: waits for the hero photo, never longer than 2.2 s ---------- */
