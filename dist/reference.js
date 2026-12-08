@@ -147,6 +147,24 @@
   $('#close-review').addEventListener('click',()=>dialog.close());dialog.addEventListener('close',()=>{document.body.classList.remove('is-locked');lenis&&lenis.start();});dialog.addEventListener('click',event=>{if(event.target!==dialog)return;const rect=dialog.getBoundingClientRect();if(event.clientX<rect.left||event.clientX>rect.right||event.clientY<rect.top||event.clientY>rect.bottom)dialog.close();});
   $('#copy-enquiry').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(enquiry);$('#review-status').textContent='Copied. Your enquiry has not been sent.';}catch{const range=document.createRange();range.selectNodeContents(summary);getSelection().removeAllRanges();getSelection().addRange(range);$('#review-status').textContent='Select and copy the enquiry above. It has not been sent.';}});
 
+  /* ---------- consultation popup ---------- */
+  const popup=$('#consult-popup'),popupForm=$('#popup-form');
+  document.querySelectorAll('.nav-cta, [data-contact], .hero-actions .cta--gold, .mbar .pri').forEach(btn=>{
+    btn.addEventListener('click',e=>{e.preventDefault();popup.showModal();document.body.classList.add('is-locked');if(typeof lenis!=='undefined'&&lenis)lenis.stop();});
+  });
+  $('#close-popup').addEventListener('click',()=>popup.close());
+  popup.addEventListener('close',()=>{document.body.classList.remove('is-locked');if(typeof lenis!=='undefined'&&lenis)lenis.start();});
+  popup.addEventListener('click',e=>{if(e.target===popup)popup.close();});
+  popupForm.querySelector('[type=submit]').disabled=false;
+  popupForm.addEventListener('submit',e=>{
+    e.preventDefault();if($('#p-web').value)return;
+    const name=$('#p-name'),email=$('#p-email'),phone=$('#p-phone'),consent=$('#p-ok');
+    const checks=[setErr(name,name.value.trim().length>1?'':'Enter your full name'),setErr(email,emailOk(email.value.trim())?'':'Enter an email like name@example.com'),setErr(phone,phone.value.replace(/\D/g,'').length>=6?'':'Enter your phone number'),setErr(consent,consent.checked?'':'Please agree to share your enquiry')];
+    const invalid=[name,email,phone,consent][checks.indexOf(false)];if(invalid)return invalid.focus();
+    const data=Object.fromEntries(new FormData(popupForm));
+    popup.close();review({type:'consultation',...data});
+  });
+
   /* ---------- preloader: waits for the hero photo, never longer than 2.2 s ---------- */
   const pre = $("#pre"), bar = $("#pre-bar"), pct = $("#pre-pct");
   let shown = 0; const t0 = performance.now();
