@@ -13,7 +13,7 @@ window.SAVOIR_CONFIG = {
   "asOf": "2026-11-26",
   "mayfair": {
     "memberStatement": "Exclusive member of Mayfair International Realty in Dubai",
-    "address": "The Mayfair Office, Maddox Street, London W1",
+    "address": "The Mayfair Office, Maddox Street, London W1S 2PD",
     "approvedLockup": null,
     "officeExterior": null,
     "publicReleaseApproved": false

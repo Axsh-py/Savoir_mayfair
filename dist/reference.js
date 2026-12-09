@@ -9,9 +9,9 @@
     whatsapp: "+971505074686",
     dubaiAddress: "Emaar Business Park, Bldg.4, Office 502, Shk. Zayed Road, Dubai",
     rera: "25900",
-    londonAddress: "Maddox Street, London W1"  // The Mayfair Office (meeting address; Mayfair's registered office is 42–44)
+    londonAddress: "Maddox Street, London W1S 2PD"  // The Mayfair Office (meeting address; Mayfair's registered office is 42–44)
   };
-  const PLACE = { phone: "To be confirmed", whatsapp: "To be confirmed", dubaiAddress: "Dubai office address to be confirmed", rera: "to be confirmed", londonAddress: "Maddox Street, London W1 (number to be confirmed)" };
+  const PLACE = { phone: "To be confirmed", whatsapp: "To be confirmed", dubaiAddress: "Dubai office address to be confirmed", rera: "to be confirmed", londonAddress: "Maddox Street, London W1S 2PD (number to be confirmed)" };
 
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const touch = matchMedia("(hover: none), (pointer: coarse)").matches;
